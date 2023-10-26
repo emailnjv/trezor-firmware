@@ -7,6 +7,8 @@
 
 # === Import always-active modules
 # trezor imports only C modules
+import common.transport
+import common.session
 import trezor
 # trezor.utils import only C modules
 from trezor import utils
